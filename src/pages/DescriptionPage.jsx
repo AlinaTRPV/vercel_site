@@ -49,7 +49,7 @@ const DescriptionPage = () => {
                     <div className='h-100 d-flex align-items-center justify-content-center' style={{background: 'linear-gradient(135deg, #e1a7d0ff 0%, #7a2867ff 100%)'}}>
                       <div className='text-center p-4'>
                         <img
-                        src="/images/2.jpeg"
+                        src={`${process.env.PUBLIC_URL}/images/2.jpeg`}
                         alt="жабонька"
                         className='img-fluid rounded-circle shadow-lg mb-3'
                         style={{width: '200px', height: '200px', objectFit: 'cover', transition: 'transform 0.3s ease'}}
